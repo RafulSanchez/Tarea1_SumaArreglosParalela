@@ -1,0 +1,4 @@
+﻿  Tarea1_SumaArreglosParalela.cpp
+C:\Users\A C E R\Desktop\Tarea1_SumaArreglos\Tarea1_SumaArreglosParalela\Tarea1_SumaArreglosParalela.cpp(26,31): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\Users\A C E R\Desktop\Tarea1_SumaArreglos\Tarea1_SumaArreglosParalela\Tarea1_SumaArreglosParalela.cpp(25,9): warning C4101: 'i': variable local sin referencia
+  Tarea1_SumaArreglosParalela.vcxproj -> C:\Users\A C E R\Desktop\Tarea1_SumaArreglos\Tarea1_SumaArreglosParalela\x64\Debug\Tarea1_SumaArreglosParalela.exe
